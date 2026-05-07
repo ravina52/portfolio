@@ -1,0 +1,57 @@
+*{
+     background-color:rgb(255, 231, 235);
+     font-family:sans-serif;
+     margin:0px;
+     padding:0px;
+}
+ li{
+                    list-style-type:none;
+                    display:inline;
+               }
+               ul{
+                    float:right;
+                    word-spacing:20px;
+                    padding-top:20px;
+               }
+               .ico{
+                    display:inline;
+               }
+                .row{
+                    width:100%;
+                    display:flex;
+               } 
+               .col1{
+                    width:50%;
+                    margin-left: 90px;
+               }
+               .col2{
+                    width:50%;
+               }
+ 
+               .row1{
+                    width:100%;
+                    display:flex;
+               }
+               .col3{
+                    width:50%;
+               }
+               .col4{
+                    width:50%;
+               }
+              h3{
+               color:red;
+          }
+          h1{
+               color:rgb(8, 8, 8);
+               margin-left: 90px;
+          }
+         
+           table{
+               display:flex;
+               justify-content:center;
+                      }   
+p{
+     border:1px solid red;
+     background-color:red;
+     width:100px;
+}
